@@ -22,9 +22,14 @@ Components:
       * dataset pictures of portland street signs
       * utilize pre-trained models
       * tbd how
-* image intake
+* image intake from user
   * result
     * minimum: store the image that is submitted
+  * how
+    * TBD
+* image intake for model training
+  * result
+    * minimum: mechanism for processing images for training models
   * how
     * TBD
 
