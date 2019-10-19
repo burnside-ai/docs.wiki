@@ -5,3 +5,29 @@ Define what we're going to do:
 * create some tasks to actually do this
 
 
+Components:
+
+* UI
+  * result
+    * minimum: return results of location, based on provided image
+    * aspirational: sign quality, other stuff
+  * how
+    * minimum: webpage to submit a picture and receive a result
+    * aspirational: native mobile app
+* image parser
+  * result
+    * minimum: identify location of an image based on parsing the appearance of street signs
+  * how
+    * minimum: 
+      * dataset pictures of portland street signs
+      * utilize pre-trained models
+      * tbd how
+* image intake
+  * result
+    * minimum: store the image that is submitted
+  * how
+    * TBD
+
+
+Parking Lot
+* street identifier game: allow a user to view and identify location of a given image, to help train models
