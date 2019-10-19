@@ -32,4 +32,4 @@ Components:
 Parking Lot
 * street identifier game: allow a user to view and identify location of a given image, to help train models
 * find a way/source to identify or obtain street sign images
-* analytics
+* analytics around score of street signs
