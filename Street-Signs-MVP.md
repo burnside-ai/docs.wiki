@@ -17,7 +17,7 @@ Components:
 * image parser
   * result
     * minimum: identify location of an image based on parsing the appearance of street signs
-    * minimum: only accept identifiable sign images
+    * minimum: only accept identifiable sign images (e.g. is this a sign)
   * how
     * minimum: 
       * dataset pictures of portland street signs
